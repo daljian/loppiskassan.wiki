@@ -31,3 +31,8 @@ There are three types of human entities
 8. Admin can mark salesman as paid once salesman has collected the earnings.
 9. Admin can download complete purchase records for any offline processing.
 
+## Rudimental screens
+
+
+
+
