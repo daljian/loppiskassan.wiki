@@ -35,7 +35,7 @@ There are three types of human entities
 ![](https://github.com/daljian/loppiskassan/blob/master/Create%20flee%20market%20-%20step%201.png)
 
 ## Assign salesmen
-
+![](https://github.com/daljian/loppiskassan/blob/master/Create%20flee%20market%20-%20step%201-Page-2.png)
 
 
 
