@@ -32,7 +32,7 @@ There are three types of human entities
 9. Admin can download complete purchase records for any offline processing.
 
 ## Rudimental screens
-![test](https://github.com/daljian/loppiskassan/blob/master/Create%20flee%20market%20-%20step%201)
+![](https://github.com/daljian/loppiskassan/blob/master/Create%20flee%20market%20-%20step%201.png)
 
 
 
