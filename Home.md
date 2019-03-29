@@ -1,4 +1,4 @@
-# Loppiskassan
+# Loppiskassan (Ad-Hoc flee market)
 Loppiskassan is a multi-tenant, ad-hoc flee market cashier service that supports following activities
 * Open & close flee markets ad-hoc
 * Assign salesmen to flee market
