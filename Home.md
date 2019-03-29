@@ -16,7 +16,7 @@ There are three types of human entities
 1. A human creates a flee market ad-hoc, and become admin of that flee market. 
 2. Admin configure properties of that flee market, such as commision percentage (eg split between flee market organiser and salesmen), number of salesmen for the market and information and rules to be acknowledged by salesmen.
 3. Admin distribute personal self provisioning URLs to salesmen, or enter salesmen information manually.
-4. Salesmen receiving self provisioning link will need to read and abide to the rules, including privacy statement of the flee market before accepting the role as salesman. Basic information such as email, or phone number needs to be entered so that admin can give the salesmen their sales report after flee market close.
+4. Salesmen receiving self provisioning link will need to read and abide to the rules, including privacy statement of the flee market before accepting the role as salesman. Basic information such as email, or phone number needs to be entered so that admin can give the salesmen their sales report after flee market closes.
 5. Admin generate one-time link and send to cashier.
    * Cashier receiving this link will be presented with a cashier UI (implicit logged in) for this flee market which allows purchase registrations to be made.
    * Cashier also has limited UI to edit recent purchases to correct any mistakes made.
